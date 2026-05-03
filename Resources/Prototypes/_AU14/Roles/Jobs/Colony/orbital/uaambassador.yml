@@ -11,6 +11,7 @@
   icon: "AU14JobIconUAAmbassador"
   requireAdminNotify: false
   joinNotifyCrew: false
+  whitelisted: true
   supervisors: au14-job-supervisors-orbital
   accessGroups:
   - Colonist
@@ -51,7 +52,7 @@
     shoes: RMCShoesLaceupBrown
     id: AU14IDCardColonyCorporateLiaison
     outerClothing: RMCFancySuitJacketBrown
-    ears: AU14ColonyAdminHeadset
+    ears: AU14AmbassadorUAHeadset
   inhand:
   - RMCPortableVendorCorporate
 

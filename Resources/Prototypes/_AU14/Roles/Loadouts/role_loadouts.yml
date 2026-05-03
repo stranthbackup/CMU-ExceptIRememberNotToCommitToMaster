@@ -428,12 +428,34 @@
   - CannedDrinksAU14
   - SmokablesRMC
 
+- type: roleLoadout
+  id: JobAU14JobCLFSurgeon
+  points: 7
+  groups:
+  - MedJumpsuitAU14
+  - MedHatsAU14
+  - MedJacketAU14
+  - MedGlovesAU14
+  - MedMaskAU14
+  - MedBeltAU14
+  - MedPouchAU14
+  - MedPouchRightAU14
+  - MedBackpackAU14
+  - ForceMedEssentialAU14
+  - PaperworkRMC
+  - RecreationalRMC
+  - CannedDrinksAU14
+  - SmokablesRMC
+
 # military
 # govfor
 - type: roleLoadout
   id: JobAU14JobGOVFORMilitaryDoctor
   points: 7
   groups:
+  - GOVFORDoctorEquipmentAU14
+  - GOVFORDoctorUniformAU14
+  - MedJacketMilitaryAU14
   - EyewearRMCPVE
   - MasksRMCPVE
   - HeadwearRMCPVE
@@ -442,7 +464,6 @@
   - RecreationalRMC
   - CannedDrinksAU14
   - SmokablesRMC
-  - WeaponsRMC
 
 - type: roleLoadout
   id: JobAU14JobGOVFORadvisor
@@ -644,3 +665,18 @@
   - SmokablesRMC
   - ForceStampApprovedAU14
   - ForceSynthResetKeyAU14
+
+- type: roleLoadout
+  id: JobAU14JobGOVFORAuxTech
+  points: 7
+  groups:
+  - GOVFORAuxTechClothingAU14
+  - MarineBackpack
+  - EyewearRMCPVE
+  - MasksRMCPVE
+  - HeadwearRMCPVE
+  - HelmetGarbsRMCPVE
+  - PaperworkRMC
+  - RecreationalRMC
+  - CannedDrinksAU14
+  - SmokablesRMC

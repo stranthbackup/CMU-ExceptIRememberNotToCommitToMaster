@@ -1,4 +1,4 @@
-﻿- type: entity
+- type: entity
   parent: Clothing
   id: AU14IDCardBaseCivilianNoIFF
   name: identification holo-badge
@@ -47,13 +47,38 @@
   components:
   - type: PresetIdCard
     job: AU14JobCLFCellLeader
+  - type: Access
+    groups:
+    - Colonist
   - type: IdCard
     jobTitle: au14-id-job-title-colony-civilian
 
 - type: entity
   parent: AU14IDCardBaseCivilianNoIFF
   id: AU14IDCardCLFCivilian
-  name: colonist ID card
+  name: CLF guerilla ID card
+  components:
+  - type: Access
+    groups:
+    - Colonist
+  - type: IdCard
+    jobTitle: au14-id-job-title-colony-civilian
+
+- type: entity
+  parent: AU14IDCardBaseCivilianNoIFF
+  id: AU14IDCardCLFPhysician
+  name: CLF physician ID card
+  components:
+  - type: Access
+    groups:
+    - Colonist
+  - type: IdCard
+    jobTitle: au14-id-job-title-colony-civilian
+
+- type: entity
+  parent: AU14IDCardBaseCivilianNoIFF
+  id: AU14IDCardCLFSurgeon
+  name: CLF surgeon ID card
   components:
   - type: Access
     groups:
@@ -100,6 +125,14 @@
   components:
   - type: JobTitleChanger
     jobTitle: Free Press Journalist
+
+- type: entity
+  parent: AU14IDCardColonyJournalist
+  id: AU14IDCardColonyJournalistPhotojournalist
+  name: photojournalist ID card
+  components:
+  - type: JobTitleChanger
+    jobTitle: Photojournalist
 
 - type: entity
   parent: AU14IDCardBaseCivilianNoIFF
@@ -268,6 +301,13 @@
   components:
   - type: PresetIdCard
     job: AU14JobCivilianCMBDeputy
+  - type: Sprite
+    sprite: _RMC14/Objects/CMIDs/cmb_deputy.rsi
+    state: icon
+  - type: Clothing
+    slots:
+    - idcard
+    sprite: _RMC14/Objects/CMIDs/cmb_deputy.rsi
 
 - type: entity
   parent: AU14IDCardBaseCivilianNoIFF
@@ -276,6 +316,14 @@
   components:
   - type: PresetIdCard
     job: AU14JobCivilianCMBMarshal
+  - type: Sprite
+    sprite: _RMC14/Objects/CMIDs/cmb_marshal.rsi
+    state: icon
+  - type: Clothing
+    slots:
+    - idcard
+    sprite: _RMC14/Objects/CMIDs/cmb_marshal.rsi
+
 
 - type: entity
   parent: AU14IDCardBaseCivilianNoIFF

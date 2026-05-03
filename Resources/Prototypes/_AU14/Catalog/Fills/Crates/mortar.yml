@@ -7,7 +7,7 @@
   components:
   - type: StorageFill
     contents:
-    - id: AU14MortarKitRMC
+    - id: AU14MortarEquipmentCaseRMC
     - id: AU14BackpackMortarFilled
 
 - type: entity
@@ -18,7 +18,7 @@
   - type: StorageFill
     contents:
     - id: RMCMortarShellHE
-      amount: 6
+      amount: 12
 
 - type: entity
   parent: RMCCrateMortarAmmo
@@ -28,7 +28,7 @@
   - type: StorageFill
     contents:
     - id: RMCMortarShellIncendiary
-      amount: 6
+      amount: 12
 
 - type: entity
   parent: RMCCrateMortarAmmo
@@ -38,7 +38,7 @@
   - type: StorageFill
     contents:
     - id: RMCMortarShellFlare
-      amount: 6
+      amount: 12
 
 - type: entity
   parent: RMCCrateMortarAmmo
@@ -48,4 +48,4 @@
   - type: StorageFill
     contents:
     - id: RMCMortarShellFlare
-      amount: 6
+      amount: 12
