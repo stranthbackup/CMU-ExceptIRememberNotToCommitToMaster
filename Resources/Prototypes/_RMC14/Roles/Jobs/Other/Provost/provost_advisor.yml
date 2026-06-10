@@ -30,6 +30,7 @@
 
 - type: entity
   id: RMCRandomHumanoidProvostAdvisor
+  categories: [ HideSpawnMenu ]
   name: provost ghost role advisor
   suffix: Spawner, Player, Friendly, Low Law Understanding
   components:

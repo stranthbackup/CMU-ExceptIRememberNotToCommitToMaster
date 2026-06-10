@@ -71,6 +71,7 @@
 - type: entity
   parent: CMSpawnPointJobBase
   id: RMCSpawnPointProvostInspector
+  categories: [ HideSpawnMenu ]
   name: Provost Inspector spawn point
   components:
   - type: SpawnPoint

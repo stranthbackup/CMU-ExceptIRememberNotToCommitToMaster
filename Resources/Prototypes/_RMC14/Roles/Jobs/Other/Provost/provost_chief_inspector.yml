@@ -62,6 +62,7 @@
 
 - type: entity
   id: RMCRandomHumanoidProvostChiefInspector
+  categories: [ HideSpawnMenu ]
   name: provost ghost role chief inspector
   suffix: Spawner, Player, Friendly, High Law Understanding
   components:

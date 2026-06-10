@@ -55,6 +55,7 @@
 
 - type: entity
   id: RMCRandomHumanoidProvostTeamLeader
+  categories: [ HideSpawnMenu ]
   name: provost ghost role team leader
   suffix: Spawner, Player, Friendly
   components:
