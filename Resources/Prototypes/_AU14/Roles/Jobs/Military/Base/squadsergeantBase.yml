@@ -63,6 +63,8 @@
   equipment:
     id: AU14IDCardSquadSergeant
     ears: AU14HeadsetGovforCommand
+  inhand:
+  - ANPRCFillCardGOVFOR
 
 - type: startingGear
   id: AU14GearGOVFORSquadSergeantDummy

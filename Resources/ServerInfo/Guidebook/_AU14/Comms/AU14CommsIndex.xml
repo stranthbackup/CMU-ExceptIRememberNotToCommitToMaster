@@ -1,0 +1,11 @@
+<Document>
+  # Communications Reference
+
+  This section covers the radio systems used by ground forces. Good communications discipline is a force multiplier — a squad that reports what it sees and stays on the net survives contact; one that goes quiet gets flanked.
+
+  Select a topic:
+
+  - [textlink="AN/PRC-117G Radio" link="AU14CommsANPRC"] — the manpack relay radio carried by Radio Telephone Operators. Covers the radio panel, preset nets, operating modes, COMSEC fill, intercepting enemy traffic and the net log.
+
+  - [textlink="Field Headsets" link="AU14CommsHeadsets"] — the standard wearable radio every soldier carries. Covers named nets, encryption keys, relay range and direct frequency tuning.
+</Document>

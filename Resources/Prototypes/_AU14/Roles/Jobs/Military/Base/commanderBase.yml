@@ -73,7 +73,9 @@
     ears: AU14HeadsetGovforCommand
     pocket1: AU14StampCO
   inhand:
-    -  AU14TabletGovfor
+    - AU14TabletGovfor
+    - ANPRCFillCardGOVFOR
+    - ANPRCFillCardGOVFOR
 
 - type: startingGear
   id: AU14GearGOVFORPlatCoDummy

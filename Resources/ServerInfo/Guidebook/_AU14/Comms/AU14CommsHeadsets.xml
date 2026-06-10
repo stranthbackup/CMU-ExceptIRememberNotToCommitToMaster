@@ -1,0 +1,49 @@
+<Document>
+  # Field Headsets
+
+  Headsets provide short-range encrypted voice communications for all personnel. Every soldier receives one at issue, and knowing how to use it is a basic operational requirement.
+
+  <Box>
+    <GuideEntityEmbed Entity="AU14HeadsetGovforMarineFTL" Caption="Squad Headset"/>
+    <GuideEntityEmbed Entity="AU14HeadsetGovforCommand" Caption="Command Headset"/>
+  </Box>
+
+  ## Named Nets
+
+  Type [color=#3FCF8E]:h[/color] followed by your message to transmit on your headset's default channel. Most headsets also carry keys for additional channels — examine your headset to see which channels it can access and which letter each one uses (for example [color=#3FCF8E]:v[/color] for command or [color=#3FCF8E]:a[/color] for Alpha).
+
+  Named nets are secured by encryption keys loaded into the headset. You can only hear and speak on nets whose keys your headset contains; without the key, traffic on that net simply never reaches you. Keys are loaded at issue — do not remove them without orders.
+
+  ## Range and Relays
+
+  On the ground, named nets normally need a repaired [textlink="communications tower" link="RMCGuideCommunicationsTowers"] to function. An RTO wearing a powered [textlink="AN/PRC-117G" link="AU14CommsANPRC"] replaces that requirement for the nets loaded in the radio:
+
+  - Within [bold]30 tiles[/bold] of the radio you send and receive at full strength.
+  - Between [bold]30 and 45 tiles[/bold] the signal degrades — messages come through lightly garbled.
+  - Beyond [bold]45 tiles[/bold] of every relay, transmissions on that net are blocked entirely.
+
+  If no relay carrying your net is deployed in your operating area, the net falls back to normal tower-dependent routing. In short: stay near your RTO.
+
+  ## Jamming
+
+  Enemy jammers disrupt headset traffic in two ways. Standing inside a jammer's field [bold]blocks your outgoing transmissions entirely[/bold] — move out of it before you call for help. Receiving near a jammer garbles incoming traffic instead: a few mangled words at the edge of the field, near-total static at its center. Direct frequencies degrade the same way. Only the AN/PRC, with its frequency-hopping mode, can keep transmitting from inside a jam field.
+
+  ## Frequency Tuning
+
+  Tunable headsets support one extra direct frequency, independent of the named nets, transmitted with [color=#3FCF8E]:x[/color]. This works peer-to-peer and needs no tower, relay or encryption key — anyone tuned to the same number can talk.
+
+  To tune, right-click the headset and select [bold]Tune Frequency[/bold], then enter a frequency between [color=#3FCF8E]30.000[/color] and [color=#3FCF8E]87.999[/color] MHz. Both formats work: [color=#3FCF8E]30750[/color] and [color=#3FCF8E]30.750[/color] mean the same thing. The headset must be worn in your ears to transmit or receive.
+
+  - Within [bold]30 tiles[/bold] of the other person the signal is clean.
+  - Between [bold]30 and 50 tiles[/bold] the message arrives lightly garbled.
+  - Beyond [bold]50 tiles[/bold] it does not arrive at all — unless an AN/PRC with the same frequency loaded sits within 50 tiles of both of you, in which case the radio bridges the gap.
+
+  To stop using the frequency, right-click the headset and select [bold]Clear Tuned Frequency[/bold] — or [bold]Reset to Default Frequency[/bold] on headsets that shipped with a preset.
+
+  ## Common Problems
+
+  - [bold]"No frequency set" when you use :x[/bold] — you have not tuned the headset yet. Right-click it and select Tune Frequency.
+  - [bold]Only garble on a named net[/bold] — you are at the edge of relay range, or there is a jammer near you or the transmitter. If it is [italic]pure[/italic] static and you are an RTO, your AN/PRC is missing the matching COMSEC fill — headsets themselves never use fill, so taking the pack off (or loading the right card) restores clear reception. Soldiers without an AN/PRC are never affected by fill.
+  - [bold]You cannot hear anyone at all[/bold] — check that your headset actually has the encryption key for that net; if you swapped headsets, the new one may carry different keys.
+  - [bold]Nobody hears your :x traffic[/bold] — confirm the other party is tuned to exactly the same number and is in range. [color=#3FCF8E]30500[/color] and [color=#3FCF8E]30.500[/color] are the same frequency; [color=#3FCF8E]30500[/color] and [color=#3FCF8E]30050[/color] are not.
+</Document>

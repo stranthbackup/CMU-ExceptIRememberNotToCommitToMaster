@@ -25,12 +25,16 @@
       icon:
         sprite: /Textures/_AU14/Interface/au14opforhud.rsi
         state: rto
+    - type: ANPRCRadioUser
 
 - type: startingGear
   id: AU14GearopforRadioTelephoneOperator
   equipment:
     id: AU14JobIDCardopforRadioTelephoneOperator
     ears: AU14HeadsetOpforMarineFTL
+    back: ANPRC117GRadioOPFOR
+  inhand:
+  - ANPRCFillCardOPFOR
 
 - type: entity
   parent: CMSpawnPointJobBase
@@ -54,3 +58,4 @@
     head: AU14JungleBoonieHat
     jumpsuit: AU14JungleFatigues
     ears: AU14HeadsetOpforMarineFTL
+    back: ANPRC117GRadioOPFOR
