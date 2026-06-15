@@ -274,3 +274,23 @@
   color: "#92969A"
   longRange: true
   tower: true
+
+# Sentinel channels, not real nets. They only exist so the chat system can resolve
+# the :r and :x keycodes; ANPRCRadioSystem and TunableFrequencySystem intercept the
+# spoke event and do the actual routing. Keep 'r' and 'x' free of real channels.
+
+- type: radioChannel
+  id: ANPRCActiveChannel
+  name: chat-radio-anprc-sentinel
+  keycode: "r"
+  frequency: 0
+  color: "#3fcf8e"
+  longRange: true
+
+- type: radioChannel
+  id: TunableFrequencyChannel
+  name: chat-radio-tunable-sentinel
+  keycode: "x"
+  frequency: 0
+  color: "#5B9BD5"
+  longRange: false

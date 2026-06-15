@@ -1,0 +1,102 @@
+<Document>
+  # AN/PRC-117G Radio
+
+  The AN/PRC-117G is a multiband manpack radio worn on the back by the Radio Telephone Operator (RTO). It does two jobs at once: it lets a qualified RTO transmit on any programmed net with [color=#3FCF8E]:r[/color], and it acts as a relay anchor that extends headset coverage for every friendly soldier nearby.
+
+  <Box>
+    <GuideEntityEmbed Entity="ANPRC117GRadio" Caption="AN/PRC-117G"/>
+    <GuideEntityEmbed Entity="ANPRCFillCardGOVFOR" Caption="COMSEC Fill Card"/>
+  </Box>
+
+  Only personnel with RTO training can open the panel and transmit on the radio. Anyone standing near a worn, powered radio benefits from the relay automatically — no training required, so picking up a fallen RTO's pack keeps your element on the net.
+
+  ## Getting Started
+
+  The radio arrives powered on with no nets loaded. Before you go operational:
+
+  - Equip the radio in your [bold]back slot[/bold].
+  - Alt-click the radio (or use the verb menu) and select [bold]Open Radio Panel[/bold].
+  - Press [bold]+ ADD NET[/bold] and enter a short label of up to eight characters, for example [color=#3FCF8E]CMD[/color] for the command net.
+  - Press [bold]TUNE[/bold] on the new slot, open the [bold]NET[/bold] tab and pick a net from the list, for example [bold]GOVFOR Command[/bold].
+  - Click the slot row so it highlights. That is now your active transmit net.
+  - Insert your COMSEC fill card and set a callsign (both covered below).
+
+  You are ready to transmit: type [color=#3FCF8E]:r[/color] followed by your message.
+
+  ## Preset Nets
+
+  The radio holds up to [bold]four[/bold] preset slots, so you can keep command, your squad, JTAC and military police loaded at the same time. The label is only for your reference and does not affect routing.
+
+  Pressing [bold]TUNE[/bold] on a slot gives you three options:
+
+  - [bold]NET[/bold] — browse your faction's named nets and click one to assign it. This is the normal way to set up a slot. Only nets belonging to your faction are listed.
+  - [bold]FREQ[/bold] — enter a raw frequency, with or without the dot ([color=#3FCF8E]1606[/color] and [color=#3FCF8E]1.606[/color] are the same). If the frequency matches a known net it is assigned as that channel — this is also how you tune in an enemy net if you have learned their frequency. If nothing matches, the slot becomes a direct frequency (see below).
+  - [bold]CLEAR[/bold] — remove the assignment but keep the slot and its label, so you can reprogram it mid-operation.
+
+  Click a slot row to make it your active transmit net; only one net is active at a time. [bold]DEL[/bold] removes a slot entirely — if it was the active one, the radio selects the next available slot on its own.
+
+  ## Transmitting
+
+  Type [color=#3FCF8E]:r[/color] followed by your message and everyone on the active net hears it. If you get an error instead, the radio will tell you what is wrong: it is powered off, no slot is selected, the slot is empty, monitor mode is on, or you are in CT mode without a fill loaded.
+
+  Setting a [bold]callsign[/bold] prefixes every transmission you make so receivers know immediately who is speaking. Type it into the CALLSIGN field and press [bold]SET[/bold] — up to 12 characters, converted to uppercase automatically. With callsign [bold]LIMA-6[/bold] set, transmitting [color=#3FCF8E]:r All elements, advance.[/color] is heard as [bold]LIMA-6 All elements, advance.[/bold] Clear the field and press SET again to remove it.
+
+  ## Direct Frequencies
+
+  A slot tuned to a frequency with no named net becomes a direct-frequency channel, shared with anyone whose [textlink="headset" link="AU14CommsHeadsets"] is tuned to the same number.
+
+  - Without a relay, direct frequencies work peer-to-peer: clean inside [bold]30 tiles[/bold], lightly garbled out to [bold]50 tiles[/bold], nothing beyond that.
+  - A worn, powered AN/PRC with that frequency loaded bridges the gap: if both parties are within [bold]50 tiles[/bold] of the radio, they can talk even when they are far outside the peer-to-peer range of each other.
+
+  Transmit with [color=#3FCF8E]:r[/color] on the radio when the direct-frequency slot is active, or with [color=#3FCF8E]:x[/color] on a tuned headset.
+
+  ## Operating Modes
+
+  Press [bold]MODE[/bold] to cycle through four modes:
+
+  - [bold]FH — Frequency Hopping.[/bold] The default. Jamming against your transmissions is reduced by one tier (heavy becomes medium, medium becomes light, light is shrugged off entirely). Unlike standard headsets — which are blocked outright when transmitting from inside a jammer's field — the AN/PRC keeps transmitting under jamming, just degraded. The catch: standard headsets cannot follow the hopping pattern, so listeners without an AN/PRC in FH mode hear your traffic with light interference.
+  - [bold]SC — Single Channel.[/bold] Fixed frequency, no jamming resistance, but perfectly clean for everyone. Use this when most of your audience is regular soldiers on standard headsets.
+  - [bold]CT — Cipher Text.[/bold] The radio refuses to transmit at all until a COMSEC fill is loaded. Enemy radio operators without your fill hear only static. Use when communications security is critical.
+  - [bold]PT — Plain Text.[/bold] No encryption, no hopping, and jamming hits you twice as hard. Everything you send is readable by anyone on the frequency, including the enemy. Only for deliberate open broadcasts.
+
+  Note that a loaded fill secures your traffic against enemy radio operators in [italic]every[/italic] mode except PT — CT just adds the hard transmit lock on top.
+
+  ## Monitor, Scan and Squelch
+
+  [bold]MON[/bold] toggles receive-only mode. You hear all loaded nets, but [color=#3FCF8E]:r[/color] is blocked until you toggle it off. Your normal headset keys are unaffected, so you can still answer on squad nets without risking an accidental broadcast.
+
+  [bold]SCAN[/bold] also makes you hear all loaded nets, and automatically switches your active net to whichever one receives traffic, so you can answer immediately with [color=#3FCF8E]:r[/color]. It does not switch back on its own. SCAN and MON can run at the same time.
+
+  [bold]SQL[/bold] cycles the squelch gate from 0 to 5. Clean traffic always passes — squelch only filters noise:
+
+  - [bold]0[/bold] — open. Everything passes, including heavy static.
+  - [bold]1[/bold] — suppresses heavy static, including encrypted traffic you cannot decode.
+  - [bold]2[/bold] — also suppresses medium jammer garble.
+  - [bold]3[/bold] — the default. All jammer garble is suppressed; degraded long-range traffic still comes through lightly garbled.
+  - [bold]4[/bold] — also cuts off degraded signals from personnel at the edge of relay range.
+  - [bold]5[/bold] — maximum. Also suppresses frequency-hopping interference.
+
+  If you are operating near an enemy jammer and hearing nothing but squelch clicks, drop to SQL 2 or 1 — you will hear garbled fragments instead of silence.
+
+  ## COMSEC
+
+  Fill is loaded physically. RTOs and squad sergeants are issued one fill card at spawn and the commander carries two spares. Insert the card into the radio's fill slot and the COMSEC panel reads [bold]SECURED[/bold]. Each card carries one faction's key and only one can be loaded at a time — and the slot takes [italic]any[/italic] faction's card, which is deliberate: loading a captured enemy fill card is exactly how you decode their secured traffic.
+
+  With fill loaded, your transmissions on faction nets are pure static to enemy radio operators — their AN/PRC needs a matching card to decode anything at all. Fill is strictly an AN/PRC-to-AN/PRC concern: headsets have no fill slot, and a soldier whose headset carries the correct encryption key always receives clearly, fill or no fill. Transmitting on a faction net [italic]without[/italic] fill triggers a COMSEC warning; the message still goes out, but in the clear.
+
+  If the radio is at risk of capture, press [bold]ZEROIZE[/bold]. The card ejects into your hands (or at your feet if they are full). Whoever holds a fill card can read that faction's secured traffic, so destroy it or keep it safe.
+
+  ## Intercepting Enemy Traffic
+
+  Tune a slot to an enemy net's frequency with the FREQ tab and the radio will pick up their traffic. Since your headset has no encryption key for it, intercepted transmissions are delivered straight to you in [color=#FF6B6B]red text[/color] and recorded in the net log. If the enemy transmission is crypto-secured and you lack their fill, you get nothing but static — capture one of their fill cards, or wait for them to slip into the clear.
+
+  Interception rides on the enemy's own infrastructure: their traffic has to actually reach you, which means the communications tower is up or you are within range of an enemy relay carrying that net. Your radio only relays your own faction's nets — tuning someone else's frequency listens in, it never extends their coverage.
+
+  ## Net Log
+
+  The log at the bottom of the panel records the last [bold]50[/bold] entries of traffic while the radio is powered: your own [color=#3FCF8E]:r[/color] transmissions, your headset transmissions, and incoming traffic on whatever the radio is currently receiving (the active net, or all loaded nets with MON or SCAN on). Each entry shows the time, sender, net and message. Entries survive closing the panel and powering off — use the log to reconstruct the picture after heavy traffic or verify an order was sent.
+
+  ## Status Display
+
+  The display at the top of the panel summarises the radio at a glance: [bold]PWR[/bold] (power), [bold]LINK[/bold] (READY when worn with an active net; NO NET, STBY or NOT WORN otherwise), [bold]MODE[/bold], [bold]BIT[/bold] (built-in test — PASS means ready to transmit) and a [bold]FAULT[/bold] line that reads NONE when everything is in order.
+</Document>

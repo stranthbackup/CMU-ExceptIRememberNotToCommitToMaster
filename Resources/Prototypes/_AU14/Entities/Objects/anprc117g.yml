@@ -1,0 +1,86 @@
+﻿- type: entity
+  id: ANPRC117GRadio
+  name: AN/PRC-117G
+  description: >-
+    A ruggedized multiband tactical radio used by Radio Telephone Operators.
+    Program up to four preset nets with the panel, then transmit with :r.
+    While worn and powered, it relays headset traffic for everyone nearby,
+    bridging squad nets to command without a communications tower.
+  parent: BaseItem
+  components:
+
+  - type: Sprite
+    sprite: _AU14/Clothing/RTOPack/blackrtopack.rsi
+    layers:
+    - state: icon
+      map: [ "base" ]
+
+  - type: Item
+    size: Huge
+    shape:
+    - 0,0,1,1
+
+  - type: ANPRCRadio
+    activeSlot: -1
+    enabled: true
+    requiredSlot: back
+    operatorFaction: govfor
+
+  - type: ANPRCCryptoSlot
+
+  - type: ContainerContainer
+    containers:
+      fill_card: !type:ContainerSlot
+
+  - type: ItemSlots
+    slots:
+      fill_card:
+        name: COMSEC fill card
+        whitelist:
+          components:
+          - ANPRCFillCard
+
+  - type: RTORelay
+    bridgedChannels:
+    - radioGovforAlpha
+    - radioGovforBravo
+    - radioGovforCharlie
+
+  - type: UserInterface
+    interfaces:
+      enum.ANPRCRadioUI.Key:
+        type: ANPRCRadioBoundUserInterface
+
+  - type: Appearance
+
+  - type: ClothingSpeedModifier
+    walkModifier: 0.95
+    sprintModifier: 0.95
+
+  - type: Clothing
+    slots:
+    - back
+
+- type: entity
+  parent: ANPRC117GRadio
+  id: ANPRC117GRadioOPFOR
+  suffix: OPFOR
+  components:
+  - type: ANPRCRadio
+    operatorFaction: opfor
+  - type: RTORelay
+    bridgedChannels:
+    - radioOpforAlpha
+    - radioOpforBravo
+    - radioOpforCharlie
+
+- type: entity
+  parent: ANPRC117GRadio
+  id: ANPRC117GRadioCLF
+  suffix: CLF
+  components:
+  - type: ANPRCRadio
+    operatorFaction: clf
+  - type: RTORelay
+    bridgedChannels:
+    - radioCLF
