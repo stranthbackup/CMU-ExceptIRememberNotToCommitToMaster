@@ -98,6 +98,7 @@
   color: "#e2972e"
   overdose: 15
   criticalOverdose: 25
+  class: Uncommon
   metabolisms:
     Medicine:
       metabolismRate: 0.1
@@ -113,6 +114,7 @@
   color: "#1f28a7"
   overdose: 30
   criticalOverdose: 50
+  class: Common
   metabolisms:
     Medicine:
       metabolismRate: 0.1
@@ -128,6 +130,7 @@
   color: "#5887D5"
   overdose: 15
   criticalOverdose: 25
+  class: Uncommon
   metabolisms:
     Medicine:
       metabolismRate: 0.1
@@ -182,6 +185,7 @@
   desc: reagent-desc-cminaprovaline
   color: "#fe33cb"
   overdose: 110
+  class: Common
   metabolisms:
     Medicine:
       metabolismRate: 0.5
@@ -222,6 +226,7 @@
   color: "#f5e123"
   overdose: 30
   criticalOverdose: 50
+  class: Common
   metabolisms:
     Medicine:
       metabolismRate: 0.1
@@ -254,6 +259,7 @@
   color: "#d87f2b"
   overdose: 30
   criticalOverdose: 50
+  class: Uncommon
   metabolisms:
     Medicine:
       metabolismRate: 0.1
@@ -438,6 +444,7 @@
   color: "#BBEDA4"
   overdose: 30
   criticalOverdose: 50
+  class: Uncommon
   metabolisms:
     Medicine:
       metabolismRate: 0.1
