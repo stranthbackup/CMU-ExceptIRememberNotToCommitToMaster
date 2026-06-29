@@ -1,0 +1,28 @@
+- type: entity
+  parent: RMCBarrelAttachmentBase
+  id: AU14AttachmentExtendedBarrel # extended_barrel
+  name: Z11 extended compensator barrel
+  description: A Prodigy Corp made Extended Compensator, taking the best of an extended barrel and a compensator at the cost of making it heavier, smashing togethering both forms of mass to create a unique barrel. Unique barrel, Z11 Extended Compensator Barrel
+  components:
+  - type: Sprite
+    state: ebarrel
+  - type: Tag
+    tags:
+    - RMCAttachmentBarrel
+    - AU14Z11AttachmentExtendedBarrel
+  - type: AttachableVisuals
+  - type: AttachableWeaponRangedMods
+    modifiers:
+    - accuracyAddMult: 0.3
+      projectileSpeedFlat: 10
+      recoilFlat: -1
+    - conditions:
+        unwieldedOnly: true
+      recoilFlat: 1
+      accuracyAddMult: 0.2
+  - type: AttachableWieldDelayMods
+    modifiers:
+    - delay: 0.95
+
+- type: Tag
+  id: AU14Z11AttachmentExtendedBarrel
