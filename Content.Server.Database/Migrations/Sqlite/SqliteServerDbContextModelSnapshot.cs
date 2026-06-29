@@ -15,7 +15,7 @@ namespace Content.Server.Database.Migrations.Sqlite
         protected override void BuildModel(ModelBuilder modelBuilder)
         {
 #pragma warning disable 612, 618
-            modelBuilder.HasAnnotation("ProductVersion", "9.0.1");
+            modelBuilder.HasAnnotation("ProductVersion", "10.0.6");
 
             modelBuilder.Entity("Content.Server.Database.Admin", b =>
                 {
@@ -816,11 +816,6 @@ namespace Content.Server.Database.Migrations.Sqlite
                         .HasColumnType("TEXT")
                         .HasColumnName("flavor_text");
 
-                    b.Property<string>("Gender")
-                        .IsRequired()
-                        .HasColumnType("TEXT")
-                        .HasColumnName("gender");
-
                     b.Property<string>("GamemodeAntagPreferences")
                         .HasColumnType("TEXT")
                         .HasColumnName("gamemode_antag_preferences");
@@ -832,6 +827,11 @@ namespace Content.Server.Database.Migrations.Sqlite
                     b.Property<string>("GamemodeThreatPreferences")
                         .HasColumnType("TEXT")
                         .HasColumnName("gamemode_threat_preferences");
+
+                    b.Property<string>("Gender")
+                        .IsRequired()
+                        .HasColumnType("TEXT")
+                        .HasColumnName("gender");
 
                     b.Property<string>("HairColor")
                         .IsRequired()
@@ -851,9 +851,9 @@ namespace Content.Server.Database.Migrations.Sqlite
                         .HasColumnType("TEXT")
                         .HasColumnName("origin");
 
-                    b.Property<string>("ThreatPreference")
+                    b.Property<string>("Platoon")
                         .HasColumnType("TEXT")
-                        .HasColumnName("threat_preference");
+                        .HasColumnName("platoon");
 
                     b.Property<bool>("PlaytimePerks")
                         .ValueGeneratedOnAdd()
@@ -891,6 +891,10 @@ namespace Content.Server.Database.Migrations.Sqlite
                         .IsRequired()
                         .HasColumnType("TEXT")
                         .HasColumnName("species");
+
+                    b.Property<string>("ThreatPreference")
+                        .HasColumnType("TEXT")
+                        .HasColumnName("threat_preference");
 
                     b.Property<string>("XenoPostfix")
                         .IsRequired()
